@@ -6,6 +6,8 @@ ShellForge saves you from looking up the same line and swapping the address by
 hand. It reads your VPN IP from `tun0`, checks the port and prints a payload
 you can copy or pipe. It works offline.
 
+![The ShellForge menu: six payloads to choose from, each with a short description](docs/menu.png)
+
 ## Install
 
 You need Linux and Python 3.8 or newer. There are no dependencies.
@@ -18,18 +20,10 @@ Or clone the repository and run `python3 shell.py` directly.
 
 ## Usage
 
-Pick from a menu:
+Pick from the menu by number or name:
 
-```
-$ shellforge tun0 4444
-  1  bash        Bash, /dev/tcp
-  2  python      Python 3, with a pty
-  3  mkfifo      Netcat, any version
-  4  nc          Netcat with -e (traditional, ncat)
-  5  php         PHP command line
-  6  powershell  Windows PowerShell
-
-Payload:
+```bash
+shellforge tun0 4444
 ```
 
 Or name the payload and skip the menu:
